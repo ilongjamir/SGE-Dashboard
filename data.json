@@ -6907,6 +6907,31 @@
       "workDone": "",
       "remarks": "Project is now completed",
       "progress": "10"
+    },
+    {
+      "id": "mxr6qz9x5e5rm",
+      "type": "project",
+      "projectId": "mv68y4e4nminj",
+      "customName": "",
+      "site": "",
+      "date": "2026-10-29",
+      "mode": "crew",
+      "notes": "",
+      "completed": true,
+      "crewName": "",
+      "crewStart": "09:00",
+      "crewEnd": "16:00",
+      "assignments": [
+        {
+          "personId": "mqorp5sjp8179"
+        },
+        {
+          "personId": "mqorpn4i4jonr"
+        }
+      ],
+      "workDone": "Inverter turned on",
+      "remarks": "",
+      "progress": "10"
     }
   ]
 }
